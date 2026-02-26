@@ -1,0 +1,171 @@
+:root {
+  /* Brand Colors */
+  --primary: #4f46e5;
+  --primary-light: #6366f1;
+  --primary-dark: #4338ca;
+  
+  /* Page Accent Colors */
+  --products-accent: #f59e0b;
+  --recipes-accent: #10b981;
+  --weather-accent: #0ea5e9;
+  --contact-accent: #8b5cf6;
+  
+  /* Neutral Colors */
+  --dark: #1a1a1a;
+  --gray-600: #4b5563;
+  --gray-400: #9ca3af;
+  --gray-200: #e5e7eb;
+  --gray-100: #f3f4f6;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--white);
+  color: var(--dark);
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Brand gradient */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+}
+
+/* Accent backgrounds */
+.accent-products { border-color: var(--products-accent) !important; }
+.accent-recipes { border-color: var(--recipes-accent) !important; }
+.accent-weather { border-color: var(--weather-accent) !important; }
+.accent-contact { border-color: var(--contact-accent) !important; }
+
+.bg-products { background-color: rgba(245, 158, 11, 0.1) !important; }
+.bg-recipes { background-color: rgba(16, 185, 129, 0.1) !important; }
+.bg-weather { background-color: rgba(14, 165, 233, 0.1) !important; }
+.bg-contact { background-color: rgba(139, 92, 246, 0.1) !important; }
+
+.text-products { color: var(--products-accent) !important; }
+.text-recipes { color: var(--recipes-accent) !important; }
+.text-weather { color: var(--weather-accent) !important; }
+.text-contact { color: var(--contact-accent) !important; }
+
+.btn-products { 
+  background-color: var(--products-accent) !important; 
+  border-color: var(--products-accent) !important;
+  color: white !important;
+}
+.btn-recipes { 
+  background-color: var(--recipes-accent) !important; 
+  border-color: var(--recipes-accent) !important;
+  color: white !important;
+}
+.btn-weather { 
+  background-color: var(--weather-accent) !important; 
+  border-color: var(--weather-accent) !important;
+  color: white !important;
+}
+.btn-contact { 
+  background-color: var(--contact-accent) !important; 
+  border-color: var(--contact-accent) !important;
+  color: white !important;
+}
+
+/* Card hover effect */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid var(--gray-200) !important;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: 700;
+  color: var(--primary) !important;
+}
+
+/* Active nav link */
+.nav-link.active {
+  color: var(--primary) !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: var(--primary) !important;
+}
+
+/* Form inputs focus */
+.form-control:focus {
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+  border-color: var(--primary);
+}
+
+/* Primary Button */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+/* Dark Button */
+.btn-dark {
+  background-color: var(--dark);
+  border-color: var(--dark);
+}
+
+.btn-dark:hover {
+  background-color: #333;
+  border-color: #333;
+}
+
+/* Badge colors */
+.badge-products { background-color: var(--products-accent) !important; }
+.badge-recipes { background-color: var(--recipes-accent) !important; }
+.badge-weather { background-color: var(--weather-accent) !important; }
+
+/* Smooth page transitions */
+.container {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Page headers with accent */
+.page-header {
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 3px solid var(--gray-200);
+}
+
+.page-header.products-header { border-color: var(--products-accent); }
+.page-header.recipes-header { border-color: var(--recipes-accent); }
+.page-header.weather-header { border-color: var(--weather-accent); }
+.page-header.contact-header { border-color: var(--contact-accent); }
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .display-5 {
+    font-size: 1.75rem;
+  }
+  
+  .display-6 {
+    font-size: 1.5rem;
+  }
+}
